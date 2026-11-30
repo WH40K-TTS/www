@@ -292,19 +292,19 @@
       "round": "Semifinales",
       "matches": [
         { "player1": "r3dman", "score1": "", "player2": "TontacoV2", "score2": "", "winner": null },
-        { "player1": "ArisenAura", "score1": "", "player2": "Navastelroy#7355", "score2": "", "winner": null }
+        { "player1": "ArisenAura", "score1": 66, "player2": "Navastelroy#7355", "score2": 98, "winner": "Navastelroy#7355" }
       ]
     },
     {
       "round": "3º y 4º Puesto",
       "matches": [
-        { "player1": "", "score1": "", "player2": "", "score2": "", "winner": null }
+        { "player1": "ArisenAura", "score1": "", "player2": "", "score2": "", "winner": null }
       ]
     },
     {
       "round": "Final",
       "matches": [
-        { "player1": "", "score1": "", "player2": "", "score2": "", "winner": null }
+        { "player1": "Navastelroy#7355", "score1": "", "player2": "", "score2": "", "winner": null }
       ]
     }
   ]
