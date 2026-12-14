@@ -3,7 +3,7 @@ const a="005",e="Armaggedon - E2",s="Por determinar",o="Por determinar",n="upcom
 
 ## Fechas y recursos
 - **Inscripciones**: Por determinar
-- **Rondas (4)**: 14/12/2026-10/01/2027
+- **Rondas (4)**: Por determinar
 
 Cada equipo dispone de una semana por ronda para acordar y disputar sus partidas.
 
