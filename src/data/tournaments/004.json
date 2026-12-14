@@ -4,7 +4,7 @@
   "date": "19-10-2026",
   "dateEnd": "13-12-2026",
   "_COMENTARIO_valores_status": "upcoming (Próximo), ongoing (En curso), finished (Finalizado)",
-  "status": "ongoing",
+  "status": "finished",
   "format": "individual",
   "tallyFormId": "FORM_ID",
   "_COMENTARIO_infoMd": "Es lo que se ve en la página info.jsx",
@@ -304,7 +304,7 @@
     {
       "round": "Final",
       "matches": [
-        { "player1": "Navastelroy#7355", "score1": "", "player2": "r3dman", "score2": "", "winner": null }
+        { "player1": "Navastelroy#7355", "score1": "-", "player2": "r3dman", "score2": "-", "winner": "Navastelroy#7355" }
       ]
     }
   ]
