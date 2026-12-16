@@ -121,7 +121,7 @@
   },
   "r3dman": {
     "name": "r3dman",
-    "totalPoints": 12,
+    "totalPoints": 22,
     "tournaments": [
       {
         "id": "002",
@@ -146,6 +146,18 @@
         "losses": 0,
         "abandonos": 0,
         "faction": "Leagues of Votann"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 2,
+        "points": 10,
+        "pointsEarned": 10,
+        "wins": 5,
+        "losses": 0,
+        "abandonos": 1,
+        "faction": "Aeldari"
       }
     ]
   },
@@ -169,7 +181,7 @@
   },
   "Navastelroy#7355": {
     "name": "Navastelroy#7355",
-    "totalPoints": 4,
+    "totalPoints": 16,
     "tournaments": [
       {
         "id": "002",
@@ -194,6 +206,18 @@
         "losses": 1,
         "abandonos": 0,
         "faction": "Space Marines"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 1,
+        "points": 12,
+        "pointsEarned": 12,
+        "wins": 7,
+        "losses": 0,
+        "abandonos": 0,
+        "faction": "World Eaters"
       }
     ]
   },
@@ -217,7 +241,7 @@
   },
   "Sanba#3554": {
     "name": "Sanba#3554",
-    "totalPoints": 2,
+    "totalPoints": 4,
     "tournaments": [
       {
         "id": "002",
@@ -227,6 +251,18 @@
         "points": 2,
         "pointsEarned": 2,
         "wins": 2,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Genestealer Cults"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 14,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 1,
         "losses": 2,
         "abandonos": 0,
         "faction": "Genestealer Cults"
@@ -271,7 +307,7 @@
   },
   "Trabucodonosor#4172": {
     "name": "Trabucodonosor#4172",
-    "totalPoints": 2,
+    "totalPoints": 4,
     "tournaments": [
       {
         "id": "003",
@@ -284,12 +320,24 @@
         "losses": 2,
         "abandonos": 0,
         "faction": "Tyranids"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 8,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 2,
+        "losses": 0,
+        "abandonos": 1,
+        "faction": "Space Marines"
       }
     ]
   },
   "doblegwh": {
     "name": "doblegwh",
-    "totalPoints": 2,
+    "totalPoints": 4,
     "tournaments": [
       {
         "id": "002",
@@ -302,6 +350,18 @@
         "losses": 1,
         "abandonos": 0,
         "faction": "Salamanders"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 10,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 2,
+        "losses": 1,
+        "abandonos": 0,
+        "faction": "Adeptus Custodes"
       }
     ]
   },
@@ -325,7 +385,7 @@
   },
   "Suarepita#1978": {
     "name": "Suarepita#1978",
-    "totalPoints": 10,
+    "totalPoints": 12,
     "tournaments": [
       {
         "id": "002",
@@ -337,6 +397,18 @@
         "wins": 5,
         "losses": 1,
         "abandonos": 0,
+        "faction": "Death Guard"
+      },
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 15,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 1,
+        "losses": 2,
+        "abandonos": 1,
         "faction": "Death Guard"
       }
     ]
@@ -463,6 +535,240 @@
         "wins": 2,
         "losses": 1,
         "abandonos": 0,
+        "faction": "T'au Empire"
+      }
+    ]
+  },
+  "TontacoV2": {
+    "name": "TontacoV2",
+    "totalPoints": 7,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 3,
+        "points": 7,
+        "pointsEarned": 7,
+        "wins": 3,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Orks"
+      }
+    ]
+  },
+  "ArisenAura": {
+    "name": "ArisenAura",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 4,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 3,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Dark Angels"
+      }
+    ]
+  },
+  "Whilas#0608": {
+    "name": "Whilas#0608",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 8,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 1,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Emperor's Children"
+      }
+    ]
+  },
+  "Frankis89": {
+    "name": "Frankis89",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 8,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 3,
+        "losses": 0,
+        "abandonos": 1,
+        "faction": "Necrons"
+      }
+    ]
+  },
+  "Kastro": {
+    "name": "Kastro",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 8,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 3,
+        "losses": 1,
+        "abandonos": 0,
+        "faction": "Tyranids"
+      }
+    ]
+  },
+  "F4R0K": {
+    "name": "F4R0K",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 9,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 3,
+        "losses": 1,
+        "abandonos": 0,
+        "faction": "Black Templars"
+      }
+    ]
+  },
+  "APCC the Architect#6869": {
+    "name": "APCC the Architect#6869",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 11,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 2,
+        "losses": 1,
+        "abandonos": 0,
+        "faction": "Adeptus Custodes"
+      }
+    ]
+  },
+  "SANCHEZ_eu": {
+    "name": "SANCHEZ_eu",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 12,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 1,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Necrons"
+      }
+    ]
+  },
+  "magolor17": {
+    "name": "magolor17",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 13,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 1,
+        "losses": 2,
+        "abandonos": 0,
+        "faction": "Leagues of Votann"
+      }
+    ]
+  },
+  "Krossbones": {
+    "name": "Krossbones",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 17,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 0,
+        "losses": 3,
+        "abandonos": 0,
+        "faction": "Aeldari"
+      }
+    ]
+  },
+  "Kuri_Pe": {
+    "name": "Kuri_Pe",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 18,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 0,
+        "losses": 3,
+        "abandonos": 0,
+        "faction": "Thousand Sons"
+      }
+    ]
+  },
+  "Ralvo#1536": {
+    "name": "Ralvo#1536",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 16,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 0,
+        "losses": 2,
+        "abandonos": 2,
+        "faction": "Thousand Sons"
+      }
+    ]
+  },
+  "Manticore": {
+    "name": "Manticore",
+    "totalPoints": 2,
+    "tournaments": [
+      {
+        "id": "004",
+        "tournamentId": "004",
+        "tournamentName": "Armageddon - I2",
+        "position": 19,
+        "points": 2,
+        "pointsEarned": 2,
+        "wins": 0,
+        "losses": 2,
+        "abandonos": 1,
         "faction": "T'au Empire"
       }
     ]
